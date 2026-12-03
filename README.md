@@ -23,8 +23,8 @@ Sample coffee orders dataset used for educational and analytical purposes.
 Original source:
 **Dataset Source:** [Coffee Sales Excel Project](https://github.com/mochen862/excel-project-coffee-sales)
 ## Dashboard Preview
+![Coffee Orders Dashboard](Coffee-Orders-Dashboard.png)
 
-*Dashboard screenshot will be added here.*
 
 ## Key Skills Demonstrated
 - Data Analysis
